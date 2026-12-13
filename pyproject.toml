@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "lazaward"
+version = "0.1.0"
+description = "Colour palettes from historic sites and objects of the Middle East and North Africa"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "Alena Belova", email = "a.belova@exhibo.art" }]
+keywords = ["colour", "color", "palette", "matplotlib", "dataviz", "islamic art", "middle east", "north africa"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Visualization",
+  "Framework :: Matplotlib",
+]
+dependencies = []
+
+[project.optional-dependencies]
+matplotlib = ["matplotlib>=3.6"]
+
+[project.urls]
+Homepage = "https://exhibo-art.github.io/lazaward/"
+Source = "https://github.com/Exhibo-art/lazaward-py"
+Palettes = "https://exhibo.art"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lazaward"]

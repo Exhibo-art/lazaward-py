@@ -1,0 +1,1170 @@
+{
+ "aqsunqur": {
+  "colors": [
+   "#112B62",
+   "#003184",
+   "#1C51AB",
+   "#465E7B",
+   "#4D62A6",
+   "#926B3C",
+   "#1A80C1",
+   "#83A2BA"
+  ],
+  "order": [
+   3,
+   6,
+   8,
+   7,
+   4,
+   1,
+   5,
+   2
+  ],
+  "gradient": [
+   "#112B62",
+   "#003184",
+   "#1C51AB",
+   "#465E7B",
+   "#4D62A6",
+   "#1A80C1",
+   "#83A2BA"
+  ],
+  "type": "both",
+  "cvd_safe": true,
+  "place": "Mosque of Aqsunqur (the Blue Mosque), Cairo",
+  "source": "blue tilework",
+  "url": "https://exhibo.art/places/cairo/blue-mosque-mosque-of-aqsunqur"
+ },
+ "qalawun": {
+  "colors": [
+   "#372E24",
+   "#6F5C43",
+   "#A16746",
+   "#917859",
+   "#888D97",
+   "#B2966F",
+   "#DA8A5C",
+   "#CEBC95",
+   "#DBD6C2"
+  ],
+  "order": [
+   7,
+   1,
+   9,
+   5,
+   4,
+   3,
+   8,
+   2,
+   6
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Mausoleum of Sultan Qalawun, Cairo",
+  "source": "marble, stucco and painted wood of the mausoleum",
+  "url": "https://exhibo.art/places/cairo/qalawun-complex"
+ },
+ "ibn_tulun": {
+  "colors": [
+   "#252017",
+   "#644D27",
+   "#3C5F6D",
+   "#796137",
+   "#917D53",
+   "#69868A",
+   "#A4854C",
+   "#A5B3A9",
+   "#C8B279"
+  ],
+  "order": [
+   7,
+   1,
+   6,
+   2,
+   8,
+   9,
+   3,
+   5,
+   4
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Mosque of Ibn Tulun, Cairo",
+  "source": "courtyard stone, stucco and sky",
+  "url": "https://exhibo.art/places/cairo/mosque-of-ibn-tulun"
+ },
+ "meresankh": {
+  "colors": [
+   "#4E2D07",
+   "#7A5625",
+   "#785F47",
+   "#A07840",
+   "#AC8764",
+   "#C0A285",
+   "#9CC7E5",
+   "#D9CAC0",
+   "#F0E0B6"
+  ],
+  "order": [
+   4,
+   7,
+   9,
+   1,
+   6,
+   3,
+   8,
+   2,
+   5
+  ],
+  "gradient": [
+   "#4E2D07",
+   "#7A5625",
+   "#785F47",
+   "#A07840",
+   "#AC8764",
+   "#C0A285",
+   "#D9CAC0",
+   "#F0E0B6"
+  ],
+  "type": "both",
+  "cvd_safe": true,
+  "place": "Tomb of Queen Meresankh III, Giza",
+  "source": "painted walls of the tomb chapel",
+  "url": "https://exhibo.art/places/cairo/tomb-of-queen-meresankh-iii"
+ },
+ "dendera": {
+  "colors": [
+   "#281B07",
+   "#573A12",
+   "#7C5820",
+   "#756A40",
+   "#936A27",
+   "#A27F46",
+   "#BA9E77",
+   "#DCBD81",
+   "#F1DFAD"
+  ],
+  "order": [
+   5,
+   1,
+   9,
+   7,
+   2,
+   4,
+   8,
+   6,
+   3
+  ],
+  "gradient": [
+   "#281B07",
+   "#573A12",
+   "#7C5820",
+   "#756A40",
+   "#936A27",
+   "#A27F46",
+   "#BA9E77",
+   "#DCBD81",
+   "#F1DFAD"
+  ],
+  "type": "both",
+  "cvd_safe": true,
+  "place": "Temple of Hathor, Dendera",
+  "source": "painted ceiling",
+  "url": "https://exhibo.art/places/qena/dendera-temple-complex-temple-of-hathor"
+ },
+ "red_monastery": {
+  "colors": [
+   "#672E13",
+   "#77583F",
+   "#AC6A50",
+   "#C0773F",
+   "#B79375",
+   "#D49865",
+   "#E59A4F",
+   "#D8BFA5",
+   "#F4C07A"
+  ],
+  "order": [
+   7,
+   1,
+   8,
+   3,
+   2,
+   9,
+   5,
+   4,
+   6
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Red Monastery, Sohag",
+  "source": "painted north apse of the church",
+  "url": "https://exhibo.art/places/sohag/red-monastery-deir-anba-bishoy"
+ },
+ "lustre": {
+  "colors": [
+   "#3A3939",
+   "#816141",
+   "#9A7536",
+   "#A97E26",
+   "#9E9682",
+   "#B39248",
+   "#CAB065",
+   "#D5C18B",
+   "#D6D2C2"
+  ],
+  "order": [
+   4,
+   1,
+   9,
+   2,
+   5,
+   8,
+   7,
+   3,
+   6
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Lustre bowl from Fustat, Old Cairo (Cleveland Museum of Art, 1944.476)",
+  "source": "lustre glaze on a Fatimid bowl",
+  "url": "https://exhibo.art/museums/cairo/museum-of-islamic-art-cairo"
+ },
+ "khazneh": {
+  "colors": [
+   "#38190D",
+   "#582F1D",
+   "#693015",
+   "#884C29",
+   "#A15B2F",
+   "#876C59",
+   "#C18E6E",
+   "#EBC8AA",
+   "#F7E1CC"
+  ],
+  "order": [
+   5,
+   8,
+   1,
+   6,
+   3,
+   7,
+   2,
+   4,
+   9
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Al-Khazneh, Petra",
+  "source": "carved sandstone facade",
+  "url": "https://exhibo.art/places/petra/al-khazneh"
+ },
+ "wadi_rum": {
+  "colors": [
+   "#3D1929",
+   "#79372F",
+   "#B3704F",
+   "#C66E32",
+   "#3694F8",
+   "#47A5FE",
+   "#F39558",
+   "#F8AC72",
+   "#7BCBFE"
+  ],
+  "order": [
+   5,
+   4,
+   1,
+   9,
+   2,
+   8,
+   3,
+   7,
+   6
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Wadi Rum",
+  "source": "sand, rock and sky",
+  "url": "https://exhibo.art/places/wadi-rum/wadi-rum-protected-area"
+ },
+ "qusayr_amra": {
+  "colors": [
+   "#4C3825",
+   "#40536F",
+   "#6E5427",
+   "#705E4F",
+   "#907034",
+   "#8B8481",
+   "#CAB17E",
+   "#E5DAC3"
+  ],
+  "order": [
+   5,
+   2,
+   8,
+   1,
+   6,
+   7,
+   4,
+   3
+  ],
+  "gradient": [
+   "#4C3825",
+   "#6E5427",
+   "#705E4F",
+   "#907034",
+   "#8B8481",
+   "#CAB17E",
+   "#E5DAC3"
+  ],
+  "type": "both",
+  "cvd_safe": true,
+  "place": "Qusayr Amra",
+  "source": "wall paintings of the audience hall",
+  "url": "https://exhibo.art/places/amman/qusayr-amra"
+ },
+ "sidi_bou_said": {
+  "colors": [
+   "#0B2E5C",
+   "#7D3C3B",
+   "#8E2B69",
+   "#1F69B0",
+   "#1078D4",
+   "#818C9B",
+   "#E06A46",
+   "#4994CE",
+   "#E9EAEB"
+  ],
+  "order": [
+   7,
+   5,
+   3,
+   6,
+   1,
+   2,
+   8,
+   4,
+   9
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Sidi Bou Said, Tunis",
+  "source": "painted doors and streets",
+  "url": "https://exhibo.art/places/tunis/village-of-sidi-bou-said"
+ },
+ "kairouan": {
+  "colors": [
+   "#3C220F",
+   "#6A2310",
+   "#824516",
+   "#6A503C",
+   "#A85F14",
+   "#A67723",
+   "#BF7E1C",
+   "#CDA067",
+   "#DABFB1"
+  ],
+  "order": [
+   7,
+   1,
+   9,
+   3,
+   8,
+   4,
+   2,
+   5,
+   6
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Great Mosque of Kairouan",
+  "source": "lustre tiles and marble of the mihrab",
+  "url": "https://exhibo.art/places/kairouan/great-mosque-of-kairouan"
+ },
+ "bardo": {
+  "colors": [
+   "#2E241C",
+   "#665746",
+   "#91663D",
+   "#AD7943",
+   "#BF7A5E",
+   "#B99065",
+   "#AB9A8A",
+   "#D49F62",
+   "#F1E4D0"
+  ],
+  "order": [
+   8,
+   1,
+   7,
+   3,
+   2,
+   5,
+   6,
+   4,
+   9
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Bardo National Museum, Tunis",
+  "source": "mosaic of the days of the week and the zodiac",
+  "url": "https://exhibo.art/museums/tunis/bardo-national-museum"
+ },
+ "majorelle_blue": {
+  "colors": [
+   "#262F16",
+   "#1F3AB8",
+   "#4B5F21",
+   "#8B5C55",
+   "#708935",
+   "#6092E8",
+   "#A1B0BA",
+   "#A9BF4A",
+   "#51E6C0"
+  ],
+  "order": [
+   2,
+   8,
+   1,
+   7,
+   9,
+   6,
+   4,
+   3,
+   5
+  ],
+  "gradient": [
+   "#262F16",
+   "#4B5F21",
+   "#708935",
+   "#A1B0BA",
+   "#A9BF4A",
+   "#51E6C0"
+  ],
+  "type": "both",
+  "cvd_safe": true,
+  "place": "Jardin Majorelle, Marrakech",
+  "source": "painted villa and garden planting",
+  "url": "https://exhibo.art/places/marrakech/villa-oasis-jardin-majorelle"
+ },
+ "bou_inania": {
+  "colors": [
+   "#391B1D",
+   "#4F455C",
+   "#713E19",
+   "#715745",
+   "#858089",
+   "#B7945E",
+   "#C0C0D1",
+   "#E8D8A9",
+   "#EBEAEA"
+  ],
+  "order": [
+   3,
+   7,
+   2,
+   8,
+   6,
+   1,
+   5,
+   4,
+   9
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Bou Inania Madrasa, Meknes",
+  "source": "zellige, carved wood and stucco of the courtyard",
+  "url": "https://exhibo.art/places/fes/bou-inania-madrasa-meknes"
+ },
+ "tamegroute": {
+  "colors": [
+   "#41190B",
+   "#383321",
+   "#782B10",
+   "#4E5A2D",
+   "#6F7C3B",
+   "#AE6440",
+   "#97A06A",
+   "#CF906A",
+   "#E5B08C"
+  ],
+  "order": [
+   3,
+   7,
+   2,
+   8,
+   4,
+   1,
+   6,
+   5,
+   9
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": false,
+  "place": "Green pottery of Tamegroute",
+  "source": "green glaze and clay",
+  "url": "https://exhibo.art/places/marrakech/tamegroute-library-and-green-pottery"
+ },
+ "ait_benhaddou": {
+  "colors": [
+   "#59352B",
+   "#714435",
+   "#555039",
+   "#915E49",
+   "#A3715C",
+   "#878362",
+   "#C99A83",
+   "#D9B4A1",
+   "#D6D4DC"
+  ],
+  "order": [
+   4,
+   9,
+   6,
+   7,
+   3,
+   1,
+   8,
+   2,
+   5
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Ksar of Ait Benhaddou",
+  "source": "earth walls, palms and sky",
+  "url": "https://exhibo.art/places/marrakech/ksar-ait-benhaddou"
+ },
+ "suleymaniye": {
+  "colors": [
+   "#522711",
+   "#5D4E44",
+   "#8B4023",
+   "#6877C6",
+   "#877A6C",
+   "#6C93CB",
+   "#AAA79E",
+   "#93B0D5",
+   "#B5CDE0"
+  ],
+  "order": [
+   4,
+   3,
+   7,
+   2,
+   8,
+   1,
+   5,
+   6,
+   9
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Süleymaniye Mosque, Istanbul",
+  "source": "prayer hall dome and stained-glass windows",
+  "url": "https://exhibo.art/places/istanbul/suleymaniye-mosque"
+ },
+ "topkapi": {
+  "colors": [
+   "#163A75",
+   "#4A3927",
+   "#465668",
+   "#1E5F9E",
+   "#8D6A30",
+   "#207FB3",
+   "#789BC0",
+   "#A89A78",
+   "#E2E1D4"
+  ],
+  "order": [
+   4,
+   5,
+   9,
+   2,
+   7,
+   3,
+   8,
+   6,
+   1
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Circumcision Room, Topkapi Palace, Istanbul",
+  "source": "tile panels of the room",
+  "url": "https://exhibo.art/museums/istanbul/topkapi-palace"
+ },
+ "ayasofya": {
+  "colors": [
+   "#4D3214",
+   "#58657B",
+   "#906B2C",
+   "#B08B45",
+   "#AC9B80",
+   "#CCA861",
+   "#E3C480",
+   "#D2CECD",
+   "#EAD5A1"
+  ],
+  "order": [
+   4,
+   2,
+   8,
+   1,
+   9,
+   5,
+   3,
+   7,
+   6
+  ],
+  "gradient": [
+   "#4D3214",
+   "#58657B",
+   "#906B2C",
+   "#B08B45",
+   "#AC9B80",
+   "#CCA861",
+   "#E3C480",
+   "#D2CECD",
+   "#EAD5A1"
+  ],
+  "type": "both",
+  "cvd_safe": true,
+  "place": "Hagia Sophia, Istanbul",
+  "source": "Deesis mosaic in the upper gallery",
+  "url": "https://exhibo.art/places/istanbul/hagia-sophia-ayasofya"
+ },
+ "naqsh_e_jahan": {
+  "colors": [
+   "#333752",
+   "#433B2F",
+   "#727AA3",
+   "#8E8574",
+   "#A28E57",
+   "#A6ADB8",
+   "#CDC16B",
+   "#CDC69E",
+   "#C2E8FF"
+  ],
+  "order": [
+   7,
+   1,
+   6,
+   2,
+   3,
+   8,
+   5,
+   4,
+   9
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Shah Mosque, Naqsh-e Jahan Square, Isfahan",
+  "source": "tilework of the iwan",
+  "url": "https://exhibo.art/places/isfahan/naqsh-e-jahan-square-meydan-e-emam-isfahan"
+ },
+ "golestan": {
+  "colors": [
+   "#242123",
+   "#44605F",
+   "#77643D",
+   "#539591",
+   "#B79941",
+   "#B69F64",
+   "#D6B142",
+   "#DDBD68",
+   "#D1CEC4"
+  ],
+  "order": [
+   7,
+   1,
+   9,
+   3,
+   4,
+   6,
+   2,
+   5,
+   8
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Golestan Palace, Tehran",
+  "source": "painted tiles of the palace walls",
+  "url": "https://exhibo.art/museums/tehran/golestan-palace"
+ },
+ "malwiya": {
+  "colors": [
+   "#321A06",
+   "#4E2D10",
+   "#734B29",
+   "#6B5D50",
+   "#A08259",
+   "#D8A965",
+   "#F1CA89",
+   "#FCEABD"
+  ],
+  "order": [
+   6,
+   1,
+   4,
+   5,
+   3,
+   2,
+   7,
+   8
+  ],
+  "gradient": [
+   "#321A06",
+   "#4E2D10",
+   "#734B29",
+   "#6B5D50",
+   "#A08259",
+   "#D8A965",
+   "#F1CA89",
+   "#FCEABD"
+  ],
+  "type": "both",
+  "cvd_safe": true,
+  "place": "Malwiya Minaret, Samarra",
+  "source": "brick, dust and sky",
+  "url": "https://exhibo.art/places/baghdad/great-mosque-of-samarra-and-the-malwiya-minaret"
+ },
+ "blue_desert": {
+  "colors": [
+   "#493224",
+   "#6C4528",
+   "#936134",
+   "#8C7665",
+   "#B37F41",
+   "#C39361",
+   "#F0C483",
+   "#A4D4F5"
+  ],
+  "order": [
+   5,
+   8,
+   1,
+   4,
+   7,
+   2,
+   3,
+   6
+  ],
+  "gradient": [
+   "#493224",
+   "#6C4528",
+   "#936134",
+   "#8C7665",
+   "#B37F41",
+   "#C39361",
+   "#F0C483"
+  ],
+  "type": "both",
+  "cvd_safe": true,
+  "place": "Blue Desert by Jean Verame, Sinai",
+  "source": "painted boulders and granite",
+  "url": "https://exhibo.art/places/saint-catherine/blue-desert-jean-verame"
+ },
+ "deir_el_medina": {
+  "colors": [
+   "#2E3D45",
+   "#4D452F",
+   "#66432E",
+   "#606155",
+   "#6B633C",
+   "#93906D",
+   "#8D9794",
+   "#B4B384",
+   "#D1E0E3"
+  ],
+  "order": [
+   8,
+   1,
+   9,
+   3,
+   7,
+   4,
+   5,
+   6,
+   2
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Tomb of Sennedjem, Deir el-Medina, Luxor",
+  "source": "painted walls of the burial chamber",
+  "url": "https://exhibo.art/places/luxor/deir-el-medina-village-of-the-tomb-builders"
+ },
+ "bagawat": {
+  "colors": [
+   "#734739",
+   "#BD8162",
+   "#B99367",
+   "#C7975A",
+   "#CB987B",
+   "#C8A899",
+   "#D0A97E",
+   "#E9CA9D",
+   "#F3DEBF"
+  ],
+  "order": [
+   4,
+   1,
+   9,
+   6,
+   2,
+   7,
+   8,
+   5,
+   3
+  ],
+  "gradient": [
+   "#734739",
+   "#BD8162",
+   "#B99367",
+   "#C7975A",
+   "#CB987B",
+   "#C8A899",
+   "#D0A97E",
+   "#E9CA9D",
+   "#F3DEBF"
+  ],
+  "type": "sequential",
+  "cvd_safe": null,
+  "place": "Chapel of the Exodus, Bagawat, Kharga Oasis",
+  "source": "dome painting, from a facsimile at The Met",
+  "url": "https://exhibo.art/places/kharga/bagawat-necropolis"
+ },
+ "shali": {
+  "colors": [
+   "#4D371C",
+   "#70593A",
+   "#897252",
+   "#7D8BA4",
+   "#A48C68",
+   "#BFA072",
+   "#ACB3C0",
+   "#D3BA90",
+   "#CACDD1"
+  ],
+  "order": [
+   6,
+   4,
+   1,
+   9,
+   3,
+   7,
+   2,
+   8,
+   5
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Shali, Siwa",
+  "source": "salt-mud walls of the old town",
+  "url": "https://exhibo.art/places/siwa/shali-fortress"
+ },
+ "kom_el_shuqafa": {
+  "colors": [
+   "#362404",
+   "#564320",
+   "#6D5B3A",
+   "#725E51",
+   "#937F60",
+   "#A89B96",
+   "#C9B893",
+   "#D2D1D3",
+   "#E7E0C3"
+  ],
+  "order": [
+   2,
+   9,
+   6,
+   5,
+   8,
+   4,
+   7,
+   1,
+   3
+  ],
+  "gradient": [
+   "#362404",
+   "#564320",
+   "#6D5B3A",
+   "#725E51",
+   "#937F60",
+   "#A89B96",
+   "#C9B893",
+   "#D2D1D3",
+   "#E7E0C3"
+  ],
+  "type": "sequential",
+  "cvd_safe": null,
+  "place": "Catacombs of Kom el-Shuqafa, Alexandria",
+  "source": "carved stone and a painted dome from the Tigrane Pasha Street tomb",
+  "url": "https://exhibo.art/places/alexandria/catacombs-of-kom-el-shuqafa"
+ },
+ "nubian": {
+  "colors": [
+   "#351F15",
+   "#78533A",
+   "#CE4837",
+   "#B95B53",
+   "#2D88BA",
+   "#A87D56",
+   "#8087AF",
+   "#B3C2E3",
+   "#D7CB70"
+  ],
+  "order": [
+   3,
+   5,
+   9,
+   1,
+   6,
+   8,
+   4,
+   7,
+   2
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Gharb Soheil, Aswan",
+  "source": "painted house front",
+  "url": "https://exhibo.art/places/aswan/gharb-soheil-nubian-village"
+ },
+ "essaouira": {
+  "colors": [
+   "#0A295D",
+   "#021B8D",
+   "#0745A5",
+   "#375364",
+   "#745B49",
+   "#2174B9",
+   "#5390B3",
+   "#CAAD69",
+   "#6AD1FD"
+  ],
+  "order": [
+   2,
+   8,
+   9,
+   4,
+   6,
+   1,
+   5,
+   7,
+   3
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Essaouira",
+  "source": "fishing boat and medina walls",
+  "url": "https://exhibo.art/places/essaouira/medina-of-essaouira"
+ },
+ "chefchaouen": {
+  "colors": [
+   "#222435",
+   "#49287D",
+   "#1C479C",
+   "#26547A",
+   "#735245",
+   "#25639F",
+   "#4A81C5",
+   "#7E9CC6",
+   "#CED6DD"
+  ],
+  "order": [
+   2,
+   9,
+   5,
+   7,
+   1,
+   4,
+   3,
+   8,
+   6
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Chefchaouen",
+  "source": "blue-washed lanes",
+  "url": "https://exhibo.art/museums/tetouan/kasbah-museum-chefchaouen"
+ },
+ "at_turaif": {
+  "colors": [
+   "#5C4533",
+   "#6F4E33",
+   "#946133",
+   "#846A52",
+   "#BB9768",
+   "#87B0E2",
+   "#CFAC75",
+   "#EBC88F",
+   "#B9D2EC"
+  ],
+  "order": [
+   3,
+   6,
+   8,
+   1,
+   9,
+   5,
+   4,
+   2,
+   7
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "At-Turaif, Diriyah",
+  "source": "mud-brick walls and sky",
+  "url": "https://exhibo.art/places/riyadh/at-turaif-district-diriyah"
+ },
+ "azm_palace": {
+  "colors": [
+   "#1B2934",
+   "#273117",
+   "#584044",
+   "#3D4D1E",
+   "#905D5A",
+   "#62772D",
+   "#979D69",
+   "#8CA8D7",
+   "#DBCCBA"
+  ],
+  "order": [
+   6,
+   8,
+   1,
+   5,
+   9,
+   2,
+   7,
+   3,
+   4
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Azm Palace, Damascus",
+  "source": "painted ceiling and striped stone courtyard",
+  "url": "https://exhibo.art/museums/damascus/azm-palace-museum"
+ },
+ "al_jahili": {
+  "colors": [
+   "#4C4A23",
+   "#6E563C",
+   "#6B672C",
+   "#9A8066",
+   "#9C8539",
+   "#B3A085",
+   "#CEC1A7",
+   "#E8F0FA"
+  ],
+  "order": [
+   5,
+   8,
+   1,
+   6,
+   3,
+   2,
+   4,
+   7
+  ],
+  "gradient": [
+   "#4C4A23",
+   "#6E563C",
+   "#6B672C",
+   "#9A8066",
+   "#9C8539",
+   "#B3A085",
+   "#CEC1A7",
+   "#E8F0FA"
+  ],
+  "type": "sequential",
+  "cvd_safe": null,
+  "place": "Al Jahili Fort, Al Ain",
+  "source": "mud-brick walls and palms",
+  "url": "https://exhibo.art/museums/abu-dhabi/al-jahili-fort"
+ },
+ "pearling_path": {
+  "colors": [
+   "#301E14",
+   "#4C2717",
+   "#613A21",
+   "#5A4132",
+   "#744A2B",
+   "#81644E",
+   "#9C8D83",
+   "#8994A6",
+   "#B5CBE7"
+  ],
+  "order": [
+   5,
+   9,
+   7,
+   1,
+   8,
+   4,
+   6,
+   2,
+   3
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Bayt Siyadi, Pearling Path, Muharraq",
+  "source": "coral-stone house and carved wood",
+  "url": "https://exhibo.art/places/manama/pearling-path-visitor-centre-muharraq"
+ },
+ "al_koot": {
+  "colors": [
+   "#794B26",
+   "#966337",
+   "#917C6A",
+   "#B17947",
+   "#BB9168",
+   "#C8915A",
+   "#D3AC85",
+   "#D8BBA1",
+   "#D5DBE1"
+  ],
+  "order": [
+   6,
+   9,
+   1,
+   3,
+   8,
+   2,
+   5,
+   7,
+   4
+  ],
+  "gradient": null,
+  "type": "categorical",
+  "cvd_safe": true,
+  "place": "Al Koot Fort, Doha",
+  "source": "whitewash, wood and sky",
+  "url": "https://exhibo.art/places/doha/al-koot-fort"
+ }
+}
